@@ -1,3 +1,6 @@
+<p align="center"><img src="hero.svg" alt="Udana Kodikara, Software Engineer" width="100%"></p>
+
+
 # Hi, I'm Udana 👋
 
 Software engineer from Sri Lanka. BSc (Hons) in Information Technology, University of Moratuwa.
@@ -17,7 +20,6 @@ Java 21 · Spring Boot 3 · PostgreSQL · Angular 21 · Tailwind 4 · Docker
 Other recent work on this profile:
 - [songbook](https://github.com/Chipsey/songbook) (TypeScript)
 - [personnel-finance-pro](https://github.com/Chipsey/personnel-finance-pro) (Java)
-- [dfn-util](https://github.com/Chipsey/dfn-util) (TypeScript)
 - [watermark-app](https://github.com/Chipsey/watermark-app) (CSS)
 
 ## Tech I work with
