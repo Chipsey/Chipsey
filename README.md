@@ -7,20 +7,19 @@ Software engineer from Sri Lanka. BSc (Hons) in Information Technology, Universi
 I build full-stack products, and I make music on the side. I go by **Chipsey** because I eat chips 🍟
 
 - 💼 Software Engineer @ DirectFN
-- 🧪 Founder of **Udana Labs**, building [Alpha POS](https://alpha.udanalabs.com), a multi-tenant point-of-sale and back-office system for retail and supermarkets
+- 🧪 Founder of **Udana Labs**, building products at [udanalabs.com](https://udanalabs.com)
 - 🌱 Currently deepening: Spring Boot at scale (caching, tenant isolation, subscriptions) and Angular 21
 - 🤝 Open to collaborating on software engineering projects
 - 📫 [udanad.kodikara@gmail.com](mailto:udanad.kodikara@gmail.com)
 
-## What I'm building
+## Projects
 
-**[Alpha POS](https://alpha.udanalabs.com)**: multi-tenant POS with sales, stock, branches, roles and permissions, subscriptions and reporting.
-Java 21 · Spring Boot 3 · PostgreSQL · Angular 21 · Tailwind 4 · Docker
-
-Other recent work on this profile:
-- [songbook](https://github.com/Chipsey/songbook) (TypeScript)
-- [personnel-finance-pro](https://github.com/Chipsey/personnel-finance-pro) (Java)
-- [watermark-app](https://github.com/Chipsey/watermark-app) (CSS)
+| Project | Link |
+|---|---|
+| **Alpha POS**: multi-tenant point-of-sale and back-office system (Java 21, Spring Boot, Angular 21, PostgreSQL) | [alpha.udanalabs.com](https://alpha.udanalabs.com) |
+| **Finance**: personal finance app | [finance.udanalabs.com](https://finance.udanalabs.com) |
+| **Sellora Perfume**: online store | [perfume.sellora.udanalabs.com](https://perfume.sellora.udanalabs.com) |
+| **Sellora Tech**: online store | [tech.sellora.udanalabs.com](https://tech.sellora.udanalabs.com) |
 
 ## Tech I work with
 
