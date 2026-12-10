@@ -44,9 +44,4 @@ I produce music. Have a listen:
 [![Apple Music](https://img.shields.io/badge/Apple%20Music-Listen-brightgreen)](https://music.apple.com/lk/artist/udana-dhananja-kodikara/1632611798)
 [![Spotify](https://img.shields.io/badge/Spotify-Listen-green)](https://open.spotify.com/artist/7ERe3tRyPHRV5H4r0KIWXt?si=Lb6q4zSkRy-kxUoDbw878Q)
 
-## GitHub stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Chipsey&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chipsey&layout=compact&hide_border=true)
-
 Ask me about software engineering or music production.
